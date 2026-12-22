@@ -1,0 +1,20 @@
+# Render output & preview artifacts
+renders/
+snapshots/
+*.mp4
+*.mov
+*.webm
+
+# Local caches
+.thumbnails/
+.waveform-cache/
+node_modules/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS
+.DS_Store
